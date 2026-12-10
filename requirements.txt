@@ -1,0 +1,17 @@
+
+fastapi
+uvicorn[standard]
+streamlit
+pydantic
+pydantic-settings
+python-dotenv
+httpx
+langchain
+langchain-core
+langchain-community
+langchain-ollama
+langchain-huggingface
+sentence-transformers
+pypdf
+pytest
+pytest-asyncio
